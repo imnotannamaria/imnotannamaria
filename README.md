@@ -1,6 +1,6 @@
 # Hi, I'm Anna Maria 👋🏽
 
-Full-stack software engineer, 5 years shipping production software end-to-end with **TypeScript**, **React**, and **Python**. Currently at **Hotglue**, working on a personal finance fintech: React Native on the front, FastAPI on the back. On the side I build open source dev tools. It's how I learn best: pick a problem, ship something real, make it public.
+Full-stack software engineer, 5 years shipping production software end-to-end with **TypeScript**, **React**, and **Python**. Currently at **Hotglue**, building the integration platform that lets SaaS teams ship native integrations fast. On the side I build open source dev tools. It's how I learn best: pick a problem, ship something real, make it public.
 
 I care about owning features end to end, writing tests that actually catch regressions, and the small details that make a tool feel good to use.
 
@@ -9,8 +9,7 @@ I care about owning features end to end, writing tests that actually catch regre
 ---
 
 ## What I'm up to
-
-- 🛠️ Shipping features end to end for a personal finance fintech built on Open Finance (React Native + FastAPI + PostgreSQL)
+- 🔌 Just joined **Hotglue**, working on embedded integrations and data pipelines
 - 🎨 Maintaining [**entrepta**](https://entrepta.vercel.app/): 62 copy-paste components, 7 themes, installs with one `npx` command. Accessible and hardened by default.
 - ⌚ Building [**wristkit**](https://wristkit-web.vercel.app/): Apple Health data on your website — copy-paste React components, your own Supabase, zero telemetry.
 - 🎓 Postgraduate in **AI Engineering** at FIAP (Apr 2026, expected 2027)
@@ -35,7 +34,7 @@ const stack = {
 ---
 
 ## A few things I've shipped
-
+- 💳 Shipped features end to end for a personal finance fintech built on Open Finance (React Native + FastAPI + PostgreSQL).
 - 💬 **Co-led** a WhatsApp chatbot for one of Brazil's largest dental care providers. **97k+ user re-engagements in 3 months**, **44% faster** than phone, **+5 NPS points**. Featured in an official WhatsApp Business success story.
 - 🌱 **Owned the frontend architecture** of a B2B SaaS for GHG Protocol compliance reporting (Next.js, Zustand, Tailwind). Built ~25 emission calculators that replaced a ~3-hour specialist workflow with a 5-minute self-service flow.
 - 🧰 Built [**entrepta**](https://entrepta.vercel.app/) end to end with Claude Code as primary pair: design system, CLI, docs site, accessibility and security hardening.
