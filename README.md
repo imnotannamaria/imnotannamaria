@@ -1,6 +1,6 @@
 # Hi, I'm Anna Maria 👋🏽
 
-Full-stack software engineer, 5 years shipping production software end-to-end with **TypeScript**, **React**, and **Python**. Currently at **Hotglue**, building the integration platform that lets SaaS teams ship native integrations fast. On the side I build open source dev tools. It's how I learn best: pick a problem, ship something real, make it public.
+Full-stack software engineer, 5+ years shipping production software end-to-end with **TypeScript**, **React**, and **Python**. Currently at **Hotglue**, building the integration platform that lets SaaS teams ship native integrations fast. On the side I build open source dev tools. It's how I learn best: pick a problem, ship something real, make it public.
 
 I care about owning features end to end, writing tests that actually catch regressions, and the small details that make a tool feel good to use.
 
