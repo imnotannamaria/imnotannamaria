@@ -7,7 +7,7 @@ Full-stack software engineer, 5+ years shipping production software end-to-end w
 ---
 
 ## What I'm up to
-- 🔌 Just joined **Hotglue*.
+- 🔌 Just joined **Hotglue**.
 - 🎨 Maintaining [**entrepta**](https://entrepta.vercel.app/): 62 copy-paste components, 7 themes, installs with one `npx` command. Accessible and hardened by default.
 - ⌚ Building [**wristkit**](https://wristkit-web.vercel.app/): Apple Health data on your website — copy-paste React components, your own Supabase, zero telemetry.
 - 🎓 Postgraduate in **AI Engineering** at FIAP (Apr 2026, expected 2027)
